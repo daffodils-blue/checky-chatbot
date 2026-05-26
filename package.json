@@ -1,0 +1,11 @@
+{
+  "name": "edu-flow-lms",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "start": "node scripts/serve.js",
+    "dev": "node scripts/serve.js"
+  }
+}
